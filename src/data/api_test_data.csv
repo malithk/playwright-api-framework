@@ -1,0 +1,4 @@
+testCase,endpoint,method,userId,expectedStatus
+valid_user,/users/1,GET,1,200
+invalid_user,/users/9999,GET,9999,404
+missing_user,/users/,GET,,400
